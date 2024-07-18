@@ -1,6 +1,4 @@
-## Project 2:
-
-Deploy a Microservices Application on AWS Elastic Beanstalk with Docker and GitHub Actions
+## Deploy a Microservices Application on AWS Elastic Beanstalk with Docker and GitHub Actions
 
 Objective:
 
