@@ -50,3 +50,7 @@ Set up alarms and dashboards for visibility.
 Use IAM roles and policies for secure access.
 
 Set up security groups and VPC flow logs.
+
+[![Next: Step 2 - Initialize the Project and Create Microservices](https://img.shields.io/badge/Next%20Step-Initialize%20the%20Project%20and%20Create%20Microservices-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-1:-Create-a-Git-Repository)
+
+---
