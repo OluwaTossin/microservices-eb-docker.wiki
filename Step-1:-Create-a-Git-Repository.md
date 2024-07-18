@@ -38,3 +38,4 @@ Creating a Git repository is the first step in managing your microservices proje
 
 [Next Page: Step 2: Initialize the Project and Create Microservices](link-to-next-page)
 
+[![Next: Step 2 - Initialize the Project and Create Microservices](https://img.shields.io/badge/Next%20Step-Initialize%20the%20Project%20and%20Create%20Microservices-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-2:-Initialize-the-Project-and-Create-Microservices)
