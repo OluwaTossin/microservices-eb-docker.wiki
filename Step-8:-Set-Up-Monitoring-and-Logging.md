@@ -22,5 +22,5 @@ Secure your AWS environment by setting up appropriate IAM roles, policies, and n
 
 ---
 
-[![Next: Home]([![Home](https://img.shields.io/badge/Next%20Step-Home-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Home)
-)](https://github.com/OluwaTossin/microservices-eb-docker/wiki)
+[![Home](https://img.shields.io/badge/Next%20Step-Home-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Home)
+
