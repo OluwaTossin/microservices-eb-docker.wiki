@@ -51,6 +51,6 @@ Use IAM roles and policies for secure access.
 
 Set up security groups and VPC flow logs.
 
-[![Next: Step 2 - [Create a Git Repository](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-1:-Create-a-Git-Repository)](https://img.shields.io/badge/Next%20Step-Initialize%20the%20Project%20and%20Create%20Microservices-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-1:-Create-a-Git-Repository)
+[![Next: Step 1 - [Create a Git Repository](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-1:-Create-a-Git-Repository)](https://img.shields.io/badge/Next%20Step-Create%20a%20Git%20Repository-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-1:-Create-a-Git-Repository)
 
 ---
