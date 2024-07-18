@@ -73,3 +73,6 @@ git commit -m "Initialized project and created microservices (Step 2). Added Doc
 git push origin main
 ```
 ![image](https://github.com/user-attachments/assets/2cea6d63-8dcb-442d-9f7d-22df85ae7783)
+
+
+[![Next: Step 4 - Test Microservices Locally](https://img.shields.io/badge/Next%20Step-Test%20Microservices%20Locally-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-4:-Test-Microservices-Locally)
