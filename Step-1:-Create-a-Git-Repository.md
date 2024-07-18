@@ -1,5 +1,3 @@
-## Step 1: Create a Git Repository
-
 Creating a Git repository is the first step in managing your microservices project. Follow these steps to create and clone a repository on GitHub.
 
 ### Actions
