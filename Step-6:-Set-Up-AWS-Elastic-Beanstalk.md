@@ -39,4 +39,6 @@ We will create a separate Elastic Beanstalk environment for each service.
 
 ---
 
-[![Next: Step 8 - Configure CI/CD with GitHub Actions](https://img.shields.io/badge/Next%20Step-Configure%20CI/CD%20with%20GitHub%20Actions-blue)](link-to-step-8)
+[![Next: Step 7 - Configure CI CD with GitHub Actions](https://img.shields.io/badge/Next%20Step-Configure%20CI%20CD%20with%20GitHub%20Actions-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-7:-Configure-CI-CD-with-GitHub-Actions)
+
+---
