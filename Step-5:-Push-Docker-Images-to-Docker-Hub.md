@@ -27,3 +27,8 @@ docker push tjesctacy/service2:latest
 
 ![image](https://github.com/user-attachments/assets/6208f274-c2ed-4d7a-9970-e6852bbd8662)
 ![image](https://github.com/user-attachments/assets/3c9d2ea4-25ab-40dc-9632-d06f21bad4c4)
+
+
+[![Next: Step 6 - Set Up AWS Elastic Beanstalk](https://img.shields.io/badge/Next%20Step-Set%20Up%20AWS%20Elastic%20Beanstalk-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-6:-Set-Up-AWS-Elastic-Beanstalk)
+
+---
