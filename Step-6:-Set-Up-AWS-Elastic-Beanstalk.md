@@ -1,7 +1,5 @@
 We will create a separate Elastic Beanstalk environment for each service.
 
-### Detailed Steps:
-
 1. **Go to the Elastic Beanstalk Console:**
    - Log in to the AWS Management Console.
    - Navigate to the Elastic Beanstalk service by searching for "Elastic Beanstalk" in the search bar at the top of the page.
