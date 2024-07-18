@@ -186,3 +186,6 @@ git push origin main
 ```
 ![image](https://github.com/user-attachments/assets/4e165cc0-b453-40ca-a8ea-df7877b97d12)
 ![image](https://github.com/user-attachments/assets/e959cc0a-f465-4c82-b5fb-24bb27e991d4)
+
+
+[![Next: Step 8 - Set Up Monitoring and Logging](https://img.shields.io/badge/Next%20Step-Set%20Up%20Monitoring%20and%20Logging-blue)](https://github.com/OluwaTossin/microservices-eb-docker/wiki/Step-8:-Set-Up-Monitoring-and-Logging)
